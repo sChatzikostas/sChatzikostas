@@ -1,33 +1,55 @@
-# 👋 Hi, I’m @sChatzikostas
-- 👀 **I’m interested in...**  
-  Building scalable backend systems, taming databases with SQL, and optimizing performance like a chef perfecting a recipe. I enjoy designing secure APIs, role-based access control (RBAC) systems, and highly analytic platforms that crunch numbers like it’s cardio.  
 
-- 🌱 **I’m currently learning...**  
-  Advanced FastAPI magic, multi-tenant architectures, and how to avoid deploying updates right before dinner.  
+# Hi, I'm Sotiris Chatzikostas 👋
 
-- 💞️ **I’m looking to collaborate on...**  
-  Backend projects with a love for analytics, automation, and anything database-heavy. If it involves solving tricky problems and writing clean code, count me in!  
+**Backend / Platform Software Engineer**
 
-- 📫 **How to reach me...**  
-  Connect with me on [LinkedIn](https://www.linkedin.com/in/sotiris-chatzikostas) or drop me an email; carrier pigeons are not yet supported.  
+Software engineer with 16+ years of professional experience across software development, product engineering, technical leadership, and production systems.
 
-- 😄 **Pronouns:**  
-  He/Him  
+My professional background spans enterprise software, financial systems, educational technology, digital commerce, and defense-sector software development.
 
-- ⚡ **Fun fact:**  
-  I designed an automated accounting system and a multi-restaurant management platform, and somehow I’m still finding edge cases that defy all logic. Also, my logging system is so detailed it could probably write its own memoir.  
+My primary focus is designing, building, and operating reliable software platforms, combining backend engineering, data-intensive applications, infrastructure, and automation.
 
-### 💻 Tech I Work With  
-- **Languages:** Python, SQL  
-- **Frameworks/Tools:** FastAPI, MySQL, DBeaver, PyCharm, Linux  
+I approach software engineering as an end-to-end responsibility, from understanding business requirements and making architectural decisions to implementation, deployment, and long-term maintenance.
 
-- **Current Deployment:**  
-  Built and deployed backend systems on Linux servers with **cron jobs**, a custom **supervisor process manager**, and a **logging and update system** so robust it feels like having a live narrator for the apps.  
-  Implemented **role-based access control (RBAC)** and multi-company user management to keep data secure and admins sane. The systems generate everything from trial balances to balance sheets and help track finances, income, costs, and expenses in real-time.  
+## Areas of Expertise
 
-Feel free to explore my repos and connect if you’re into similar things! 😄
+- Backend engineering and API design
+- Software architecture and system integration
+- Relational database design and query optimization
+- Authentication, authorization, and multi-tenant systems
+- Financial, accounting, and business management systems
+- Data processing and business process automation
+- Full-stack development and digital product engineering
+- Legacy application modernization
+- Production infrastructure, observability, and deployment automation
+- Technical leadership and engineering coordination
 
-<!---
-sChatzikostas/sChatzikostas is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Technology Stack
+
+| Domain | Technologies |
+|---|---|
+| Languages | Python, SQL, PHP, JavaScript, TypeScript |
+| Backend | FastAPI, REST APIs, Celery |
+| Databases & Storage | MySQL, MongoDB, ClickHouse, S3-compatible storage |
+| Infrastructure | Linux, Docker, Nginx, Apache |
+| Observability | Grafana, Prometheus, structured logging |
+| Web & Mobile | HTML, CSS, Vite, Capacitor |
+| Engineering | Git, GitHub, CI/CD, automated testing |
+
+## AI-Assisted Engineering
+
+I integrate AI into structured software engineering workflows, combining multi-agent orchestration, context management, technical audits, code review, and automated validation.
+
+My focus is on improving engineering productivity while preserving reproducibility, code quality, human oversight, and technical accountability.
+
+## Engineering Philosophy
+
+- Keep complexity intentional.
+- Favor maintainability over unnecessary abstraction.
+- Prefer evidence over assumptions.
+- Automate repetition, not responsibility.
+- Treat reliability, security, and observability as engineering requirements.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/sotiris-chatzikostas)
